@@ -1,5 +1,5 @@
 # ===== KONFIG =====
-$Targets     = @("8.8.8.8", "1.1.1.1")  # Adresser som skal pinges
+$Targets     = @("10.10.30.1", "77.106.163.106")  # Adresser som skal pinges
 $LogFolder   = "C:\Logs\Ping"           # Loggmappe
 $RetentionDays = 7                      # Antall dager å beholde logger
 
