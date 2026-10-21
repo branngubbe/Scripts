@@ -1,10 +1,10 @@
 # PowerShell Script to Organize Photos by Month
 
 # Define the folder containing the images
-$sourceFolder = "C:\Users\brann\OneDrive\Pictures\Camera Roll"
+$sourceFolder = "C:\Users\oddgroen\OneDrive - Atea\Bilder\Skjermbilder"
 
 # Define the target folder for organized photos
-$targetFolder = "C:\Users\brann\OneDrive\Bilder 1\2024\mobilbilder"
+$targetFolder = "C:\Users\oddgroen\OneDrive - Atea\Bilder\Skjermbilder"
 
 # Define the log file with dynamic naming based on the current date and time
 $logFileName = "organize_log_$(Get-Date -Format 'yyyyMMdd_HHmmss').txt"

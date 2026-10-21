@@ -1,3 +1,10 @@
+#lokale tilpassninger/test filer
+local.*
+local_*
+local/
+
+
+
 # Windows image file caches
 Thumbs.db
 ehthumbs.db
